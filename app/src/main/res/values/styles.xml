@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="StyleTextVariant">
+        <item name="android:fontFamily">@font/inter_24pt_regular</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/activity_layout_variant</item>
+    </style>
+
+    <style name="StyleNoteTextVariant_20">
+        <item name="android:fontFamily">@font/inter_24pt_regular</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/blue_black</item>
+    </style>
+
+    <style name="StyleNoteTextVariant_18">
+        <item name="android:fontFamily">@font/inter_18pt_regular</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/activity_layout_variant</item>
+    </style>
+
+    <style name="StyleNoteTextVariant_16">
+        <item name="android:fontFamily">@font/inter_18pt_regular</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/activity_layout_variant</item>
+    </style>
+    <style name="StyleNoteTextVariant_16_tint">
+        <item name="android:fontFamily">@font/inter_18pt_regular</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/gray</item>
+    </style>
+
+    <style name="StyleNoteTextVariant_15">
+        <item name="android:fontFamily">@font/inter_18pt_regular</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/activity_layout_variant</item>
+    </style>
+
+    <style name="StyleNoteTextVariant_14">
+        <item name="android:fontFamily">@font/inter_18pt_regular</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/gray</item>
+    </style>
+
+    <style name="StyleNoteTextVariant_menu">
+        <item name="android:fontFamily">@font/inter_18pt_regular</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/blue_black</item>
+    </style>
+    <style name="StyleNoteTextVariant_trash">
+        <item name="android:fontFamily">@font/inter_18pt_regular</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/blue_black</item>
+    </style>
+    <style name="StyleNoteTextVariant_calendare">
+        <item name="android:fontFamily">@font/inter_18pt_regular</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/activity_layout_variant</item>
+    </style>
+</resources>

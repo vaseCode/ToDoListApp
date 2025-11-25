@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp">
+
+        <TextView
+            android:id="@+id/t_settings_text_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="80dp"
+            android:gravity="bottom"
+            android:paddingBottom="20dp"
+            android:text="@string/settings_text"
+            style="@style/StyleTextVariant"
+            android:background="@drawable/ic_menu"/>
+
+        <Button
+            android:id="@+id/button_menu"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/ic_list"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="10dp"
+            android:layout_marginStart="10dp"
+            android:contentDescription="@string/button_speakable_text_marker"/>
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="25dp"
+        android:text="@string/note_style_text"
+        style="@style/StyleNoteTextVariant_16_tint"/>
+    <FrameLayout
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="25dp"
+            android:text="@string/font_size_text"
+            style="@style/StyleNoteTextVariant_20"/>
+        <Spinner
+            android:id="@+id/spinner_font_size"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|end"/>
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="25dp"
+            android:text="@string/note_sort_text"
+            style="@style/StyleNoteTextVariant_20"/>
+        <Spinner
+            android:id="@+id/spinner_sort"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|end"/>
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="25dp"
+        android:text="@string/main_settings_text"
+        style="@style/StyleNoteTextVariant_16_tint"/>
+
+    <FrameLayout
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|start"
+            android:layout_marginStart="25dp"
+            android:text="@string/theme_text"
+            style="@style/StyleNoteTextVariant_20"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|end|top"
+            android:layout_marginEnd="15dp"
+            android:text="Светлая"
+            style="@style/StyleNoteTextVariant_16_tint"/>
+        <Switch
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="15dp"
+            tools:ignore="UseSwitchCompatOrMaterialXml"
+            android:layout_gravity="center_vertical|end|bottom"/>\
+
+<!--        <Spinner-->
+<!--            android:id="@+id/spinner_setting_sort"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_gravity="center_vertical|end"/>-->
+    </FrameLayout>
+
+</LinearLayout>

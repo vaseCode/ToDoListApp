@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">ToDoListApp</string>
+    <string name="text_notes">Заметки</string>
+    <string name="note_name">Мое приключение...</string>
+    <string name="note_text">Какой-то текст. Hello World ( ͡° ͜ʖ ͡°) Почему тут так много соли... Напишите сюда ваши мысли и мы их прочитаем</string>
+
+    <string name="button_speakable_text_marker">Меню</string>
+    <string name="note_hint_text">Текст заметки...</string>
+    <string name="settings_text">Настройки</string>
+    <string name="note_style_text">Стиль блокнота</string>
+
+    <string name="selected_item">Selected item:</string>
+    <string name="note_sort_text">Сортировка заметок</string>
+    <string name="font_size_text">Размер шрифта</string>
+    <string name="main_settings_text">Общие настройки</string>
+    <string name="theme_text">Тема</string>
+    <string name="menu_t_settings">Настройки</string>
+    <string name="menu_t_note">Заметки</string>
+    <string name="menu_t_trash">Корзина</string>
+    <string name="trash_text">Корзина</string>
+    <string name="reundo_text">Восстановить</string>
+    <string name="getall_text">Выбрать все</string>
+    <string name="count_word_text_trash">букв</string>
+    <string name="timeline_text">Календарь</string>
+    <string name="time_text">Время</string>
+    <string name="data_text">Дата</string>
+    <string name="text_time_8">8:00</string>
+    <string name="text_time_10">10:00</string>
+    <string name="text_time_12">12:00</string>
+    <string name="text_time_14">14:00</string>
+    <string name="text_time_16">16:00</string>
+    <string name="text_time_18">18:00</string>
+    <string name="text_time_20">20:00</string>
+    <string name="text_time_22">22:00</string>
+    <string name="text_time_24">24:00</string>
+    <string-array name="fonts_size">
+        <item>Большой</item>
+        <item>Средний</item>
+        <item>Маленький</item>
+    </string-array>
+
+</resources>

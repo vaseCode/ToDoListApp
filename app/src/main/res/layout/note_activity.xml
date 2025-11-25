@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp">
+
+        <EditText
+            android:id="@+id/t_note_text_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="80dp"
+            android:gravity="bottom"
+            android:paddingBottom="20dp"
+            android:hint="@string/note_name"
+            android:textColorHint="@color/activity_layout_variant"
+            style="@style/StyleTextVariant"
+            android:background="@drawable/ic_menu"/>
+
+        <Button
+            android:id="@+id/button_menu"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/ic_list"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="10dp"
+            android:layout_marginStart="10dp"
+            android:contentDescription="@string/button_speakable_text_marker"/>
+    </FrameLayout>
+
+    <EditText
+        android:layout_width="352dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        style="@style/StyleNoteTextVariant_18"
+        android:hint="@string/note_text"/>
+
+
+</LinearLayout>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp">
+
+        <TextView
+            android:id="@+id/t_note_text_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="80dp"
+            android:gravity="bottom"
+            android:paddingBottom="20dp"
+            android:text="@string/trash_text"
+            style="@style/StyleTextVariant"
+            android:background="@drawable/ic_menu"/>
+
+        <Button
+            android:id="@+id/button_menu"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/ic_list"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="10dp"
+            android:layout_marginStart="10dp"
+            android:contentDescription="@string/button_speakable_text_marker"/>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end|bottom"
+            android:layout_marginBottom="15dp">
+
+            <Button
+                android:layout_width="100dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="1dp"
+                android:text="@string/reundo_text"
+                android:background="@drawable/ic_getall"
+                style="@style/StyleNoteTextVariant_trash"/>
+            <Button
+                android:layout_width="100dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:text="@string/getall_text"
+                android:background="@drawable/ic_getall"
+                style="@style/StyleNoteTextVariant_trash"/>
+
+        </LinearLayout>
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="320dp"
+        android:layout_height="74dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="5dp">
+
+        <ImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="74dp"
+            android:background="@drawable/ic_button"/>
+
+        <EditText
+            android:layout_width="240dp"
+            android:layout_height="22dp"
+            android:hint="@string/note_hint_text"
+            style="@style/StyleNoteTextVariant_16"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="15dp"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:layout_marginBottom="10dp"
+            android:layout_marginEnd="5dp"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="22dp"
+                android:text="1223238789"
+                style="@style/StyleNoteTextVariant_15"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="22dp"
+                android:layout_marginStart="5dp"
+                android:text="@string/count_word_text_trash"
+                style="@style/StyleNoteTextVariant_15"/>
+
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>
